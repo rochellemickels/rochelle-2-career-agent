@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:10:55.932392+00:00",
+  "generated_at": "2026-12-25T18:52:39.670371+00:00",
   "state": "complete",
   "message": "Scan, score, commit, and publish workflow completed.",
   "sources": [
@@ -8,27 +8,27 @@
       "source_type": "ashby",
       "slug": "openai",
       "status": "ok",
-      "jobs_found": 887,
+      "jobs_found": 878,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:56.343176+00:00"
+      "checked_at": "2026-12-25T18:52:40.497524+00:00"
     },
     {
       "company": "Anthropic",
       "source_type": "greenhouse",
       "slug": "anthropic",
       "status": "ok",
-      "jobs_found": 735,
+      "jobs_found": 736,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:57.278602+00:00"
+      "checked_at": "2026-12-25T18:52:41.557836+00:00"
     },
     {
       "company": "GitLab",
       "source_type": "greenhouse",
       "slug": "gitlab",
       "status": "ok",
-      "jobs_found": 236,
+      "jobs_found": 246,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:57.643338+00:00"
+      "checked_at": "2026-12-25T18:52:41.986248+00:00"
     },
     {
       "company": "HubSpot",
@@ -37,25 +37,25 @@
       "status": "ok",
       "jobs_found": 33,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:57.859890+00:00"
+      "checked_at": "2026-12-25T18:52:42.118627+00:00"
     },
     {
       "company": "Gusto",
       "source_type": "greenhouse",
       "slug": "gusto",
       "status": "ok",
-      "jobs_found": 83,
+      "jobs_found": 87,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:58.096689+00:00"
+      "checked_at": "2026-12-25T18:52:42.281013+00:00"
     },
     {
       "company": "Toast",
       "source_type": "greenhouse",
       "slug": "toast",
       "status": "ok",
-      "jobs_found": 312,
+      "jobs_found": 307,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:58.508216+00:00"
+      "checked_at": "2026-12-25T18:52:42.645195+00:00"
     },
     {
       "company": "Dialpad",
@@ -64,25 +64,25 @@
       "status": "ok",
       "jobs_found": 15,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:58.666066+00:00"
+      "checked_at": "2026-12-25T18:52:42.757057+00:00"
     },
     {
       "company": "GoDaddy",
       "source_type": "greenhouse",
       "slug": "godaddy",
       "status": "ok",
-      "jobs_found": 19,
+      "jobs_found": 18,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:58.826577+00:00"
+      "checked_at": "2026-12-25T18:52:42.883714+00:00"
     },
     {
       "company": "Block",
       "source_type": "greenhouse",
       "slug": "block",
       "status": "ok",
-      "jobs_found": 176,
+      "jobs_found": 174,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:59.160605+00:00"
+      "checked_at": "2026-12-25T18:52:43.154281+00:00"
     },
     {
       "company": "Webflow",
@@ -91,7 +91,7 @@
       "status": "ok",
       "jobs_found": 0,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:59.241049+00:00"
+      "checked_at": "2026-12-25T18:52:43.207553+00:00"
     },
     {
       "company": "Figma",
@@ -100,7 +100,7 @@
       "status": "ok",
       "jobs_found": 152,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:59.505426+00:00"
+      "checked_at": "2026-12-25T18:52:43.476012+00:00"
     },
     {
       "company": "Dropbox",
@@ -109,25 +109,25 @@
       "status": "ok",
       "jobs_found": 82,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:10:59.781476+00:00"
+      "checked_at": "2026-12-25T18:52:43.706529+00:00"
     },
     {
       "company": "Affirm",
       "source_type": "greenhouse",
       "slug": "affirm",
       "status": "ok",
-      "jobs_found": 203,
+      "jobs_found": 202,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:00.052182+00:00"
+      "checked_at": "2026-12-25T18:52:43.957948+00:00"
     },
     {
       "company": "Stripe",
       "source_type": "greenhouse",
       "slug": "stripe",
       "status": "ok",
-      "jobs_found": 726,
+      "jobs_found": 721,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:00.587713+00:00"
+      "checked_at": "2026-12-25T18:52:44.503164+00:00"
     },
     {
       "company": "Zapier",
@@ -136,7 +136,7 @@
       "status": "ok",
       "jobs_found": 2,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:00.638362+00:00"
+      "checked_at": "2026-12-25T18:52:44.542523+00:00"
     },
     {
       "company": "Vercel",
@@ -145,7 +145,7 @@
       "status": "ok",
       "jobs_found": 0,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:00.674734+00:00"
+      "checked_at": "2026-12-25T18:52:44.584796+00:00"
     },
     {
       "company": "Remote",
@@ -154,7 +154,7 @@
       "status": "ok",
       "jobs_found": 0,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:00.768441+00:00"
+      "checked_at": "2026-12-25T18:52:44.638307+00:00"
     },
     {
       "company": "Notion",
@@ -163,16 +163,16 @@
       "status": "ok",
       "jobs_found": 174,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:00.907358+00:00"
+      "checked_at": "2026-12-25T18:52:44.960993+00:00"
     },
     {
       "company": "DoorDash",
       "source_type": "greenhouse",
       "slug": "doordashusa",
       "status": "ok",
-      "jobs_found": 392,
+      "jobs_found": 395,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:01.382434+00:00"
+      "checked_at": "2026-12-25T18:52:45.567998+00:00"
     },
     {
       "company": "AnswerRocket",
@@ -181,43 +181,43 @@
       "status": "ok",
       "jobs_found": 2,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:01.467584+00:00"
+      "checked_at": "2026-12-25T18:52:45.646388+00:00"
     },
     {
       "company": "Braze",
       "source_type": "greenhouse",
       "slug": "braze",
       "status": "ok",
-      "jobs_found": 380,
+      "jobs_found": 386,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:02.062113+00:00"
+      "checked_at": "2026-12-25T18:52:46.299687+00:00"
     },
     {
       "company": "Datadog",
       "source_type": "greenhouse",
       "slug": "datadog",
       "status": "ok",
-      "jobs_found": 380,
+      "jobs_found": 375,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:02.469354+00:00"
+      "checked_at": "2026-12-25T18:52:46.729488+00:00"
     },
     {
       "company": "Twilio",
       "source_type": "greenhouse",
       "slug": "twilio",
       "status": "ok",
-      "jobs_found": 110,
+      "jobs_found": 111,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:02.695665+00:00"
+      "checked_at": "2026-12-25T18:52:46.914635+00:00"
     },
     {
       "company": "Pinterest",
       "source_type": "greenhouse",
       "slug": "pinterest",
       "status": "ok",
-      "jobs_found": 130,
+      "jobs_found": 136,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:02.898548+00:00"
+      "checked_at": "2026-12-25T18:52:47.135360+00:00"
     },
     {
       "company": "Reddit",
@@ -226,7 +226,7 @@
       "status": "ok",
       "jobs_found": 170,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:03.213051+00:00"
+      "checked_at": "2026-12-25T18:52:47.521371+00:00"
     },
     {
       "company": "Airbnb",
@@ -235,7 +235,7 @@
       "status": "ok",
       "jobs_found": 198,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:03.576203+00:00"
+      "checked_at": "2026-12-25T18:52:47.843228+00:00"
     },
     {
       "company": "Deel",
@@ -244,34 +244,34 @@
       "status": "error",
       "jobs_found": 0,
       "message": "HTTPError: HTTP Error 404: Not Found",
-      "checked_at": "2026-12-23T19:11:03.697025+00:00"
+      "checked_at": "2026-12-25T18:52:47.876996+00:00"
     },
     {
       "company": "Asana",
       "source_type": "greenhouse",
       "slug": "asana",
       "status": "ok",
-      "jobs_found": 113,
+      "jobs_found": 117,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:03.980977+00:00"
+      "checked_at": "2026-12-25T18:52:48.099120+00:00"
     },
     {
       "company": "Intercom",
       "source_type": "greenhouse",
       "slug": "intercom",
       "status": "ok",
-      "jobs_found": 164,
+      "jobs_found": 168,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:04.255796+00:00"
+      "checked_at": "2026-12-25T18:52:48.328552+00:00"
     },
     {
       "company": "Samsara",
       "source_type": "greenhouse",
       "slug": "samsara",
       "status": "ok",
-      "jobs_found": 308,
+      "jobs_found": 313,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:04.853511+00:00"
+      "checked_at": "2026-12-25T18:52:48.832252+00:00"
     },
     {
       "company": "Klaviyo",
@@ -280,7 +280,7 @@
       "status": "ok",
       "jobs_found": 114,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:05.127209+00:00"
+      "checked_at": "2026-12-25T18:52:49.085219+00:00"
     },
     {
       "company": "Amplitude",
@@ -289,7 +289,7 @@
       "status": "error",
       "jobs_found": 0,
       "message": "HTTPError: HTTP Error 404: Not Found",
-      "checked_at": "2026-12-23T19:11:05.205953+00:00"
+      "checked_at": "2026-12-25T18:52:49.161800+00:00"
     },
     {
       "company": "Confluent",
@@ -298,7 +298,7 @@
       "status": "ok",
       "jobs_found": 0,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:05.256342+00:00"
+      "checked_at": "2026-12-25T18:52:49.193807+00:00"
     },
     {
       "company": "Plaid",
@@ -307,25 +307,25 @@
       "status": "ok",
       "jobs_found": 126,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:05.361225+00:00"
+      "checked_at": "2026-12-25T18:52:49.299825+00:00"
     },
     {
       "company": "Instacart",
       "source_type": "greenhouse",
       "slug": "instacart",
       "status": "ok",
-      "jobs_found": 66,
+      "jobs_found": 67,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:05.526052+00:00"
+      "checked_at": "2026-12-25T18:52:49.439738+00:00"
     },
     {
       "company": "Coinbase",
       "source_type": "greenhouse",
       "slug": "coinbase",
       "status": "ok",
-      "jobs_found": 218,
+      "jobs_found": 214,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:05.812720+00:00"
+      "checked_at": "2026-12-25T18:52:49.691325+00:00"
     },
     {
       "company": "Squarespace",
@@ -334,16 +334,16 @@
       "status": "ok",
       "jobs_found": 28,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:05.999906+00:00"
+      "checked_at": "2026-12-25T18:52:49.788417+00:00"
     },
     {
       "company": "Elastic",
       "source_type": "greenhouse",
       "slug": "elastic",
       "status": "ok",
-      "jobs_found": 317,
+      "jobs_found": 316,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:06.501276+00:00"
+      "checked_at": "2026-12-25T18:52:50.346110+00:00"
     },
     {
       "company": "Gainsight",
@@ -352,25 +352,25 @@
       "status": "ok",
       "jobs_found": 28,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:06.634002+00:00"
+      "checked_at": "2026-12-25T18:52:50.426452+00:00"
     },
     {
       "company": "Scale AI",
       "source_type": "greenhouse",
       "slug": "scaleai",
       "status": "ok",
-      "jobs_found": 148,
+      "jobs_found": 145,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:06.859978+00:00"
+      "checked_at": "2026-12-25T18:52:50.642311+00:00"
     },
     {
       "company": "Brex",
       "source_type": "greenhouse",
       "slug": "brex",
       "status": "ok",
-      "jobs_found": 280,
+      "jobs_found": 283,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:07.089786+00:00"
+      "checked_at": "2026-12-25T18:52:50.919539+00:00"
     },
     {
       "company": "Ramp",
@@ -379,25 +379,25 @@
       "status": "ok",
       "jobs_found": 178,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:07.217886+00:00"
+      "checked_at": "2026-12-25T18:52:51.079077+00:00"
     },
     {
       "company": "NICE",
       "source_type": "greenhouse",
       "slug": "nice",
       "status": "ok",
-      "jobs_found": 159,
+      "jobs_found": 160,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:07.582157+00:00"
+      "checked_at": "2026-12-25T18:52:51.333703+00:00"
     },
     {
       "company": "Zafin",
       "source_type": "greenhouse",
       "slug": "zafinlabsamericasinc",
       "status": "ok",
-      "jobs_found": 30,
+      "jobs_found": 33,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:07.763023+00:00"
+      "checked_at": "2026-12-25T18:52:51.459562+00:00"
     },
     {
       "company": "Nimble Gravity",
@@ -406,7 +406,7 @@
       "status": "ok",
       "jobs_found": 13,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:07.941675+00:00"
+      "checked_at": "2026-12-25T18:52:51.565681+00:00"
     },
     {
       "company": "Talkdesk",
@@ -415,7 +415,7 @@
       "status": "ok",
       "jobs_found": 43,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:08.102977+00:00"
+      "checked_at": "2026-12-25T18:52:51.682380+00:00"
     },
     {
       "company": "Sitetracker",
@@ -424,7 +424,7 @@
       "status": "ok",
       "jobs_found": 15,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:11.527422+00:00"
+      "checked_at": "2026-12-25T18:52:52.400746+00:00"
     },
     {
       "company": "Atmosera",
@@ -433,7 +433,7 @@
       "status": "ok",
       "jobs_found": 9,
       "message": "Public career feed refreshed.",
-      "checked_at": "2026-12-23T19:11:12.111068+00:00"
+      "checked_at": "2026-12-25T18:52:53.209850+00:00"
     },
     {
       "company": "Buyers Edge Platform",
@@ -442,7 +442,7 @@
       "status": "error",
       "jobs_found": 0,
       "message": "HTTPError: HTTP Error 404: Not Found",
-      "checked_at": "2026-12-23T19:11:12.190258+00:00"
+      "checked_at": "2026-12-25T18:52:53.263544+00:00"
     }
   ]
 }
